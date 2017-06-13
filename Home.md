@@ -1,1 +1,1 @@
-Some errors
+Welcome to the prepack wiki!
