@@ -3,4 +3,4 @@ Prepack diagnostic messages provide details on why Prepack has failed to optimiz
 In general, a diagnostic message also points to the source code location of the expression or statement that causes the failure, a call stack for the execution that reached the error location, as well as information on how the unknown environmental value propagated to the failure location.
 
 PP0001 to be defined  
-PP0002 might be an object with an unknown valueOf or toString method
+[PP0002 might be an object with an unknown valueOf or toString method](https://github.com/facebook/prepack/wiki/PP0002:-might-be-an-object-with-an-unknown-valueOf-or-toString-method)
