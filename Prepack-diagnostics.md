@@ -3,8 +3,8 @@ Prepack diagnostic messages provide details on why Prepack has failed to optimiz
 In general, a diagnostic message also points to the source code location of the expression or statement that causes the failure, a call stack for the execution that reached the error location, as well as information on how the unknown environmental value propagated to the failure location.
 
 PP0001 to be defined  
-[PP0002 might be an object with an unknown valueOf or toString method](https://github.com/facebook/prepack/wiki/PP0002)
+[PP0002 might be an object with an unknown valueOf or toString method](https://github.com/facebook/prepack/wiki/PP0002)  
 [PP0003 might not be an object, hence the in/instanceof operator might throw a TypeError]
-(https://github.com/facebook/prepack/wiki/PP0003)
+(https://github.com/facebook/prepack/wiki/PP0003)  
 [PP0004 might be an object that behaves badly for the in/instanceof operator]
-(https://github.com/facebook/prepack/wiki/PP0004)
+(https://github.com/facebook/prepack/wiki/PP0004)  
