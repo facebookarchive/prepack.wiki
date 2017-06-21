@@ -9,5 +9,6 @@ PP0001 to be defined
 [PP0005 might not be a function](https://github.com/facebook/prepack/wiki/PP0005)  
 [PP0006 eval argument must be a known value](https://github.com/facebook/prepack/wiki/PP0006)   
 [PP0007 with object must be a known value](https://github.com/facebook/prepack/wiki/PP0007)  
-[PP0008 might be a symbol or an object with an unknown valueOf or toString or Symbol.toPrimitive method](https://github.com/facebook/prepack/wiki/PP0008)  
+[PP0008 might be a symbol or an object with an unknown valueOf or toString or Symbol.toPrimitive method](https://github.com/facebook/prepack/wiki/PP0008)    
+[PP0009 unknown base class](https://github.com/facebook/prepack/wiki/PP0009)
 
