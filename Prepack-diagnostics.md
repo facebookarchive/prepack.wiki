@@ -14,5 +14,5 @@ PP0001 to be defined
 [PP0010 unknown super class prototype](https://github.com/facebook/prepack/wiki/PP0010)    
 [PP0011 property key value is unknown](https://github.com/facebook/prepack/wiki/PP0011)    
 [PP0012 reference base value is unknown](https://github.com/facebook/prepack/wiki/PP0012)    
-[PP0013 for in loops over unknown collections is not yet supported](https://github.com/facebook/prepack/wiki/PP0013)
+[PP0013 for in loops over unknown objects is not yet supported](https://github.com/facebook/prepack/wiki/PP0013)
 
