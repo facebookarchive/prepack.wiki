@@ -1,0 +1,3 @@
+The collection value that the for in loop is enumerating is an [unknown value](https://github.com/facebook/prepack/wiki/Unknown-Abstract-value). In general, analyzing the loop body to determine the effects the loop has on the heap, get's very complicated and makes the rest of the analysis lose precision. Therefore this is not yet supported.
+
+To work around this limitation, consider changing the environment model so that the collection value expression is known to Prepack. Alternatively, the entire loop can be placed inside a __residual section (but only if the loop has no effect on the heap visible to Prepack). 
