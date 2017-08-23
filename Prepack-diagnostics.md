@@ -21,6 +21,7 @@ PP0001 to be defined
   
 [PP1001 Additional function not defined in the global object](https://github.com/facebook/prepack/wiki/PP1001)  
 [PP1002 Additional function may terminate abruptly](https://github.com/facebook/prepack/wiki/PP1002)  
-[PP1003 Property write conflicts with write in additional function](https://github.com/facebook/prepack/wiki/PP1003)
+[PP1003 Property write conflicts with write in additional function](https://github.com/facebook/prepack/wiki/PP1003)  
+[PP1004 syntax error](https://github.com/facebook/prepack/wiki/PP1004)  
 
 
