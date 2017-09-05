@@ -18,10 +18,11 @@ PP0001 to be defined
 [PP0014 for of loops over unknown collections are not yet supported](https://github.com/facebook/prepack/wiki/PP0014)   
 [PP0015 unknown computed property name](https://github.com/facebook/prepack/wiki/PP0015)  
 [PP0016 global code may end abruptly](https://github.com/facebook/prepack/wiki/PP0016)  
+[PP0017 unfrozen object leaked before end of global code](https://github.com/facebook/prepack/wiki/PP0017)  
   
-[PP1001 Additional function not defined in the global object](https://github.com/facebook/prepack/wiki/PP1001)  
-[PP1002 Additional function may terminate abruptly](https://github.com/facebook/prepack/wiki/PP1002)  
-[PP1003 Property write conflicts with write in additional function](https://github.com/facebook/prepack/wiki/PP1003)  
+[PP1001 additional function not defined in the global object](https://github.com/facebook/prepack/wiki/PP1001)  
+[PP1002 additional function may terminate abruptly](https://github.com/facebook/prepack/wiki/PP1002)  
+[PP1003 property write conflicts with write in additional function](https://github.com/facebook/prepack/wiki/PP1003)  
 [PP1004 syntax error](https://github.com/facebook/prepack/wiki/PP1004)  
 
 
