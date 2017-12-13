@@ -20,7 +20,7 @@ PP0001 to be defined
 [PP0016 global code may end abruptly](https://github.com/facebook/prepack/wiki/PP0016)  
 [PP0017 unfrozen object leaked before end of global code](https://github.com/facebook/prepack/wiki/PP0017)  
 [PP0018 module import may fail with an exception](https://github.com/facebook/prepack/wiki/PP0018)  
-[PP0019 __registerReactComponentRoot() failed due to bail-out on root component](https://github.com/facebook/prepack/wiki/PP0018)  
+[PP0020 __registerReactComponentRoot() failed due to bail-out on root component](https://github.com/facebook/prepack/wiki/PP0018)  
 [PP1001 additional function not defined in the global object](https://github.com/facebook/prepack/wiki/PP1001) 
 [PP1002 additional function may terminate abruptly](https://github.com/facebook/prepack/wiki/PP1002)  
 [PP1003 property write conflicts with write in additional function](https://github.com/facebook/prepack/wiki/PP1003)  
