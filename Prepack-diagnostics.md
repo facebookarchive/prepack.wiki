@@ -22,8 +22,8 @@ PP0001 to be defined
 [PP0018 module import may fail with an exception](https://github.com/facebook/prepack/wiki/PP0018)  
 [PP0019 an abtract value with the same name exists.
 ](https://github.com/facebook/prepack/wiki/PP0019)  
-[PP0020 __registerReactComponentRoot() failed due to bail-out on root component](https://github.com/facebook/prepack/wiki/PP0020)
-[PP0021 abstract function call inside try/catch](https://github.com/facebook/prepack/wiki/PP0021)
+[PP0020 __registerReactComponentRoot() failed due to bail-out on root component](https://github.com/facebook/prepack/wiki/PP0020)  
+[PP0021 abstract function call inside try/catch](https://github.com/facebook/prepack/wiki/PP0021)  
 [PP1001 additional function not defined in the global object](https://github.com/facebook/prepack/wiki/PP1001)  
 [PP1002 additional function may terminate abruptly](https://github.com/facebook/prepack/wiki/PP1002)  
 [PP1003 property write conflicts with write in additional function](https://github.com/facebook/prepack/wiki/PP1003)  
