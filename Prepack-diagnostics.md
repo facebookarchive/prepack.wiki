@@ -20,7 +20,7 @@ PP0001 to be defined
 [PP0016 global code may end abruptly](https://github.com/facebook/prepack/wiki/PP0016)  
 [PP0017 unfrozen object leaked before end of global code](https://github.com/facebook/prepack/wiki/PP0017)  
 [PP0018 module import may fail with an exception](https://github.com/facebook/prepack/wiki/PP0018)  
-[PP0019 an abtract value with the same name exists.
+[PP0019 an abstract value with the same name exists.
 ](https://github.com/facebook/prepack/wiki/PP0019)  
 [PP0020 __registerReactComponentRoot() failed due to bail-out on root component](https://github.com/facebook/prepack/wiki/PP0020)  
 [PP0021 abstract function call inside try/catch](https://github.com/facebook/prepack/wiki/PP0021)  
