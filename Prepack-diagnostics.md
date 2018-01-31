@@ -29,3 +29,4 @@ PP0001 to be defined
 [PP1002 additional function may terminate abruptly](https://github.com/facebook/prepack/wiki/PP1002)  
 [PP1003 property write conflicts with write in additional function](https://github.com/facebook/prepack/wiki/PP1003)  
 [PP1004 syntax error](https://github.com/facebook/prepack/wiki/PP1004)  
+[PP9000 serializer error](https://github.com/facebook/prepack/wiki/PP9000)  
