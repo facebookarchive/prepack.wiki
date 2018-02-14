@@ -27,7 +27,7 @@ PP0001 to be defined
 [PP0022 a class method incorrectly went through the serializeValue() code path](https://github.com/facebook/prepack/wiki/PP0022)  
 [PP0023 Program may terminate with exception](https://github.com/facebook/prepack/wiki/PP0023)  
 [PP0024 a value has been passed to __registerReactComponentRoot() that is not a function value or a known React abstract value](https://github.com/facebook/prepack/wiki/PP0024)    
-[PP0025 unable to evaluate "key" and "ref" on a ReactElement due to a JSXSpreadAttribute](https://github.com/facebook/prepack/wiki/PP0025)
+[PP0025 unable to evaluate "key" and "ref" on a ReactElement due to an abstract config passed to createElement](https://github.com/facebook/prepack/wiki/PP0025)
 [PP1001 additional function not defined in the global object](https://github.com/facebook/prepack/wiki/PP1001)  
 [PP1002 additional function may terminate abruptly](https://github.com/facebook/prepack/wiki/PP1002)  
 [PP1003 property write conflicts with write in additional function](https://github.com/facebook/prepack/wiki/PP1003)  
