@@ -28,7 +28,6 @@ PP0001 to be defined
 [PP0023 Program may terminate with exception](https://github.com/facebook/prepack/wiki/PP0023)  
 [PP0024 a value has been passed to __registerReactComponentRoot() that is not a function value or a known React abstract value](https://github.com/facebook/prepack/wiki/PP0024)    
 [PP0025 unable to evaluate "key" and "ref" on a ReactElement due to an abstract config passed to createElement](https://github.com/facebook/prepack/wiki/PP0025)    
-[PP0026 cannot delete descriptor when object property binding does not exist](https://github.com/facebook/prepack/wiki/PP0026)     
 [PP1001 additional function not defined in the global object](https://github.com/facebook/prepack/wiki/PP1001)  
 [PP1002 additional function may terminate abruptly](https://github.com/facebook/prepack/wiki/PP1002)  
 [PP1003 property write conflicts with write in additional function](https://github.com/facebook/prepack/wiki/PP1003)  
