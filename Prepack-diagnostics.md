@@ -29,7 +29,7 @@ PP0001 to be defined
 [PP0024 a value has been passed to __registerReactComponentRoot() that is not a function value or a known React abstract value](https://github.com/facebook/prepack/wiki/PP0024)    
 [PP0025 unable to evaluate "key" and "ref" on a ReactElement due to an abstract config passed to createElement](https://github.com/facebook/prepack/wiki/PP0025)    
 [PP0026 mutating an object with unknown properties, after some of those properties have already been used, is not yet supported](https://github.com/facebook/prepack/wiki/PP0026)    
-[PP0027 might not be an object, hence this unary operation might throw a runtime TypeError](https://github.com/facebook/prepack/wiki/PP0026)    
+[PP0027 might not be an object, hence this unary operation might throw a runtime TypeError](https://github.com/facebook/prepack/wiki/PP0027)    
 [PP1001 additional function not defined in the global object](https://github.com/facebook/prepack/wiki/PP1001)  
 [PP1002 additional function may terminate abruptly](https://github.com/facebook/prepack/wiki/PP1002)  
 [PP1003 property write conflicts with write in additional function](https://github.com/facebook/prepack/wiki/PP1003)  
