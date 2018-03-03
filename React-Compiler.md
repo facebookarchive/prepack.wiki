@@ -59,3 +59,52 @@ module.exports = MyComponent;
 ```
 
 The React compiler has a built-in React reconciler that attempts to "render" and evaluate your React application ahead-of-time. If it fails to, you'll typically be given an error/warning as to why this might not have happened. Please note: you must supply all your React components in the input bundle supplied to Prepack. The React compiler doesn't lookup `require` or `import` modules, nor does it attempt to access code from NPM or other repositories.
+
+## How a library author might use the compiler
+
+If you're a React library author, then supplying a complete bundle to Prepack with all peer dependencies (such as React, Relay, Redux etc) might not be desirable. Another approach is to provide Prepack with a "partial" bundle, where some modules are unknown ahead-of-time. This allows library authors to ship a library to their users with the benefits of Prepack but without the unnecessary need to include large frameworks in the bundle.
+
+To do this, ensure that the following Prepack compatibility settings are set:
+
+- `abstractEffectsInAdditionalFunctions` is enabled
+- `compatibility` is `node-react`
+- `reactEnabled` is enabled
+
+Below is an example of how to use these effects on the output bundle with the above settings enabled:
+
+```js
+// require all external modules, such as React, Relay and Redux
+// note: "import/export" syntax isn't supported by Prepack at this stage
+require("react")
+require("react-relay);
+
+module.exports = __evaluatePureFunction(function() {
+  // rest of your bundle code goes in here
+  // ensure the root module is returned
+  return whateverIsYourBundleModuleExports;
+});
+```
+
+When you use the `node-react` compatibility mode with Prepack, an internal mocked version of React is used to ensure that the React compiler is able to properly evaluate your code. So the below example works great:
+
+```js
+// require all external modules, such as React, Relay and Redux
+// note: "import/export" syntax isn't supported by Prepack at this stage
+require("react")
+
+module.exports = __evaluatePureFunction(function() {
+  var React = require("react")
+
+  function Child() {
+    return <span>Hello world</span>;
+  }
+
+  class App extends React.Component {
+    render() {
+      return <div><Child /></div>;
+    }
+  }
+
+  return __optimizeReactComponentTree(App);
+});
+```
