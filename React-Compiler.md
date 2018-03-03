@@ -16,7 +16,7 @@ There are other important configuration options related to the React compiler to
 
   `create-element` output is the non-JSX form of `React.createElement(SomeComponent, props, ...children)`. Alternatively, the ReactElement output can be set to `jsx`, resulting in the a form of `<SomeComponent {...props}>{children}</SomeComponent/>`.
   
-  This can be configured via the CLI using `--reactOutput=jsx` or the Node entry point `{ reactOutput: "jsx" }`.
+  This can be configured via the CLI using `--reactOutput jsx` or the Node entry point `{ reactOutput: "jsx" }`.
 
 - ### Enable pure function evaluation mode
 
@@ -25,6 +25,12 @@ There are other important configuration options related to the React compiler to
   To enable this via the Prepack CLI use `--abstractEffectsInAdditionalFunctions` and for the Prepack Node entry point use `{ abstractEffectsInAdditionalFunctions: true }`.
 
   Furthermore, with this feature enabled, you wrap other parts of your application in pure wrappers too – if they also have no global side-effects. To do this in your source code, use a special Prepack global function `__evaluatePureFunction(myPureFunction)`.
+
+- ### Set the Prepack compatibility mode to `node-react`
+
+  Prepack expects a bundle that contains all the code for all parts of the application. Sometimes it's desirable to supply a partial bundle to Prepack where some modules might be peer dependencies (such as React, Redux, Relay etc). 
+
+  Setting the Prepack compatibility option to `node-react` will provide this functionality, which can be enabled via the Prepack CLI as `--compatibility node-react` and for the Prepack Node entry point as `{ compatibility: "node-react" }`.
 
 ## Using the compiler to optimize React applications
 
