@@ -28,7 +28,7 @@ There are other important configuration options related to the React compiler to
 
 - ### Set the Prepack compatibility mode to `node-react`
 
-  Prepack expects a bundle that contains all the code for all parts of the application. Sometimes it's desirable to supply a partial bundle to Prepack where some modules might be peer dependencies (such as React, Redux, Relay etc), might be externally required and not exist inside the bundle. In this case, these modules exist simply as external `require` calls.
+  Prepack expects a bundle that contains all the code for all parts of the application. Sometimes it's desirable to supply a partial bundle to Prepack where some modules might be peer dependencies (such as React, Redux, Relay etc) and not exist inside the bundle. In this case, these modules exist simply as external `require` calls.
 
   Setting the Prepack compatibility option to `node-react` will provide this functionality, which can be enabled via the Prepack CLI as `--compatibility node-react` and for the Prepack Node entry point as `{ compatibility: "node-react" }`.
 
