@@ -26,7 +26,7 @@ There are other important configuration options related to the React compiler to
 
   Furthermore, with this feature enabled, you wrap other parts of your application in pure wrappers too – if they also have no global side-effects. To do this in your source code, use a special Prepack global function `__evaluatePureFunction(myPureFunction)`.
 
-## Using the compiler to optimize your React appliactions
+## Using the compiler to optimize React applications
 
 The React compiler works by evaluating React component trees and by making intelligent optimizations to your React components. The React compiler needs to be told the "root" component of your application bundle, and once given that it should automatically figure out the entire component tree of components from that.
 
