@@ -25,3 +25,22 @@ There are other important configuration options related to the React compiler to
   To enable this via the Prepack CLI use `--abstractEffectsInAdditionalFunctions` and for the Prepack Node entry point use `{ abstractEffectsInAdditionalFunctions: true }`.
 
   Furthermore, with this feature enabled, you wrap other parts of your application in pure wrappers too – if they also have no global side-effects. To do this in your source code, use a special Prepack global function `__evaluatePureFunction(myPureFunction)`.
+
+## Using the compiler to optimize your React appliactions
+
+The React compiler works by evaluating React component trees and by making intelligent optimizations to your React components. The React compiler needs to be told the "root" component of your application bundle, and once given that it should automatically figure out the entire component tree of components from that.
+
+To tell the React compiler what is the root component for your application, you must use a Prepack global function called `__optimizeReactComponentTree(MyRootReactComponent)`. For example:
+
+```js
+class MyComponent extends React.Component {
+  render() {
+    return <span>Hello world!</span>;
+  }
+}
+
+
+module.exports = __optimizeReactComponentTree(MyComponent);
+```
+
+The React compiler has a built-in React reconciler that attempts to "render" and evaluate your React application ahead-of-time. If it fails to, you'll typically be given an error/warning as to why this might not have happened. Please note: you must supply all your React components in the input bundle supplied to Prepack. The React compiler doesn't lookup `require` or `import` modules, nor does it attempt to access code from NPM or other repositories.
