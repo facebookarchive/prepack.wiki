@@ -22,7 +22,7 @@ PP0001 to be defined
 [PP0018 module import may fail with an exception](https://github.com/facebook/prepack/wiki/PP0018)  
 [PP0019 an abstract value with the same name exists.
 ](https://github.com/facebook/prepack/wiki/PP0019)  
-[PP0020 __registerReactComponentRoot() failed due to bail-out on root component](https://github.com/facebook/prepack/wiki/PP0020)  
+[PP0020 __optimizeReactComponentTree() React component tree (root/branch) failed](https://github.com/facebook/prepack/wiki/PP0020)  
 [PP0021 abstract function call inside try/catch](https://github.com/facebook/prepack/wiki/PP0021)  
 [PP0022 a class method incorrectly went through the serializeValue() code path](https://github.com/facebook/prepack/wiki/PP0022)  
 [PP0023 Program may terminate with exception](https://github.com/facebook/prepack/wiki/PP0023)  
