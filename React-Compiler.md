@@ -76,7 +76,7 @@ Below is an example of how to use these effects on the output bundle with the ab
 // require all external modules, such as React, Relay and Redux
 // note: "import/export" syntax isn't supported by Prepack at this stage
 require("react")
-require("react-relay);
+require("react-relay");
 
 module.exports = __evaluatePureFunction(function() {
   // rest of your bundle code goes in here
