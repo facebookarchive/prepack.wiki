@@ -30,16 +30,26 @@ There are other important configuration options related to the React compiler to
 
 The React compiler works by evaluating React component trees and by making intelligent optimizations to your React components. The React compiler needs to be told the "root" component of your application bundle, and once given that it should automatically figure out the entire component tree of components from that.
 
-To tell the React compiler what is the root component for your application, you must use a Prepack global function called `__optimizeReactComponentTree(MyRootReactComponent)`. For example:
+To tell the React compiler what is the root component for your application, you must use a Prepack global function called `__optimizeReactComponentTree(MyRootReactComponent)`. For example in your sourecode (before bundling it and passing it to Prepack) you might do:
 
 ```js
+// MyComponent.js
+import React from 'react';
+
 class MyComponent extends React.Component {
   render() {
     return <span>Hello world!</span>;
   }
 }
 
-module.exports = __optimizeReactComponentTree(MyComponent);
+// __optimizeReactComponentTree is only known to Prepack
+// so we wrap it in a conditional so the code still works
+// for local development testing without Prpeack
+if (global.__optimizeReactComponentTree) {
+  __optimizeReactComponentTree(MyComponent);
+}
+
+module.exports = MyComponent;
 ```
 
 The React compiler has a built-in React reconciler that attempts to "render" and evaluate your React application ahead-of-time. If it fails to, you'll typically be given an error/warning as to why this might not have happened. Please note: you must supply all your React components in the input bundle supplied to Prepack. The React compiler doesn't lookup `require` or `import` modules, nor does it attempt to access code from NPM or other repositories.
