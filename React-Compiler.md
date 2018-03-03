@@ -39,7 +39,6 @@ class MyComponent extends React.Component {
   }
 }
 
-
 module.exports = __optimizeReactComponentTree(MyComponent);
 ```
 
