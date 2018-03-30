@@ -33,6 +33,7 @@ PP0001 to be defined
 [PP0028 toString or valueOf might return either an object or primitive](https://github.com/facebook/prepack/wiki/PP0028)   
 [PP0029 the implies counter has exceeded the maximum value when trying to simplify abstract values](https://github.com/facebook/prepack/wiki/PP0029)   
 [PP0030 unknown property access might need to invoke a getter/setter](https://github.com/facebook/prepack/wiki/PP0030)   
+[PP0031 property access on unknown object](https://github.com/facebook/prepack/wiki/PP0031)   
 [PP1001 additional function not defined in the global object](https://github.com/facebook/prepack/wiki/PP1001)  
 [PP1002 additional function may terminate abruptly](https://github.com/facebook/prepack/wiki/PP1002)  
 [PP1003 property write conflicts with write in additional function](https://github.com/facebook/prepack/wiki/PP1003)  
