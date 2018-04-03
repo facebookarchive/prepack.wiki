@@ -35,6 +35,7 @@ PP0001 to be defined
 [PP0030 unknown property access might need to invoke a getter/setter](https://github.com/facebook/prepack/wiki/PP0030)   
 [PP0031 property access on unknown object](https://github.com/facebook/prepack/wiki/PP0031)   
 [PP0032 prototype access on unknown object](https://github.com/facebook/prepack/wiki/PP0032)   
+[PP0033 value passed to __optimize is not valid javascript function or React root component](https://github.com/facebook/prepack/wiki/PP0033)
 [PP1001 additional function not defined in the global object](https://github.com/facebook/prepack/wiki/PP1001)  
 [PP1002 additional function may terminate abruptly](https://github.com/facebook/prepack/wiki/PP1002)  
 [PP1003 property write conflicts with write in additional function](https://github.com/facebook/prepack/wiki/PP1003)  
