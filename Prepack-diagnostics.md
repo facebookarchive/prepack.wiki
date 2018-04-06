@@ -42,4 +42,5 @@ PP0001 to be defined
 [PP1004 syntax error](https://github.com/facebook/prepack/wiki/PP1004)  
 [PP1005 additional function has parameters that are not yet supported](https://github.com/facebook/prepack/wiki/PP1005)
 
+[PP8000 Result of Math.random() is made deterministic via a fixed mathRandomSeed](https://github.com/facebook/prepack/wiki/PP8000)
 [PP9000 serializer limitation](https://github.com/facebook/prepack/wiki/PP9000)  
