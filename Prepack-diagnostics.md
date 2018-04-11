@@ -37,10 +37,10 @@ PP0001 to be defined
 [PP0032 prototype access on unknown object](https://github.com/facebook/prepack/wiki/PP0032)   
 [PP0033 value passed to __optimize is not valid javascript function or React root component](https://github.com/facebook/prepack/wiki/PP0033)
 [PP1001 additional function not defined in the global object](https://github.com/facebook/prepack/wiki/PP1001)  
-[PP1002 additional function may terminate abruptly](https://github.com/facebook/prepack/wiki/PP1002)  
-[PP1003 property write conflicts with write in additional function](https://github.com/facebook/prepack/wiki/PP1003)  
+[PP1002 optimized function may terminate abruptly](https://github.com/facebook/prepack/wiki/PP1002)  
+[PP1003 property write conflicts with write in optimized function](https://github.com/facebook/prepack/wiki/PP1003)  
 [PP1004 syntax error](https://github.com/facebook/prepack/wiki/PP1004)  
-[PP1005 additional function has parameters that are not yet supported](https://github.com/facebook/prepack/wiki/PP1005)
+[PP1005 optimized function has parameters that are not yet supported](https://github.com/facebook/prepack/wiki/PP1005)
 
 [PP8000 Result of Math.random() is made deterministic via a fixed mathRandomSeed](https://github.com/facebook/prepack/wiki/PP8000)
 
