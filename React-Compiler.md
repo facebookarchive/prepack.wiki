@@ -1,5 +1,3 @@
-## React Compiler
-
 Prepack has an embedded React compiler that allows for various ahead-of-time optimizations to React applications, with the aim of improving runtime performance.
 
 ## How to use
