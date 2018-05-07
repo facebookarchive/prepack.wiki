@@ -1,4 +1,6 @@
 # Suggested reading
+If you are new to the project, and want to pick up some background knowledge, here are some pointers.
+
 ## Symbolic execution
 * [Symbolic execution on Wikipedia](https://en.wikipedia.org/wiki/Symbolic_execution)
 * Original paper on symbolic execution: [Symbolic execution and program testing](https://dl.acm.org/citation.cfm?id=360252)
