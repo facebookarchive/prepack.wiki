@@ -25,3 +25,9 @@ for  the  symbolic  execution  of  binaries](https://link.springer.com/chapter/1
 by Abstract Interpretation](http://www.di.ens.fr/~cousot/publications.www/Cousot-TCS-02-v277p47-103-2002.pdf) (program trace semantics)
 * [Abstract interpretation: a unified lattice model for static analysis of programs
 by construction or approximation of fixpoints](https://dl.acm.org/citation.cfm?doid=512950.512973)
+
+## Code generation
+* After interpretation has computed all relevant effects of the code, in the form of a final heap, the effects are being _serialized_ as another JavaScript program.
+* Thanks to the interpreter, Prepack performs [loop unrolling](https://en.wikipedia.org/wiki/Loop_unrolling) and [constant folding](https://en.wikipedia.org/wiki/Constant_folding).
+* [lambda lifting](https://en.wikipedia.org/wiki/Lambda_lifting) is applied to all residual functions that are referenced by the final heap.
+* For any residual computations outside of residual functions, Prepack also performs [common subexpression elimination](https://en.wikipedia.org/wiki/Common_subexpression_elimination).
