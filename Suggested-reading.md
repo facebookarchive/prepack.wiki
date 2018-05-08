@@ -1,4 +1,3 @@
-# Suggested reading
 If you are new to the project, and want to pick up some background knowledge, here are some pointers.
 
 ## JavaScript code processing
