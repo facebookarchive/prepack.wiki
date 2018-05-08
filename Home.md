@@ -3,3 +3,4 @@ Welcome to the Prepack wiki!
 * [Here is a list of Prepack error messages](https://github.com/facebook/prepack/wiki/Prepack-diagnostics)
 * [Suggested reading](https://github.com/facebook/prepack/wiki/Suggested-reading) to pick up the concepts used in the Prepack implementation
 * [Research papers citing Prepack](https://github.com/facebook/prepack/wiki/Research-papers-citing-Prepack)
+* [How to use Prepack to optimize and compile React components](https://github.com/facebook/prepack/wiki/react-compiler)
