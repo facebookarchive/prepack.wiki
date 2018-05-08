@@ -30,5 +30,5 @@ by construction or approximation of fixpoints](https://dl.acm.org/citation.cfm?d
 ## Code generation
 After interpretation has computed all relevant effects of the code, in the form of a final heap, the effects are being _serialized_ as another JavaScript program.
 * Thanks to the interpreter, Prepack performs [loop unrolling](https://en.wikipedia.org/wiki/Loop_unrolling) and [constant folding](https://en.wikipedia.org/wiki/Constant_folding).
-* [lambda lifting](https://en.wikipedia.org/wiki/Lambda_lifting) is applied to all residual functions that are referenced by the final heap.
+* [lambda lifting](https://en.wikipedia.org/wiki/Lambda_lifting) is applied to all residual functions that are referenced from the final heap.
 * For any residual computations outside of residual functions, Prepack also performs [common subexpression elimination](https://en.wikipedia.org/wiki/Common_subexpression_elimination).
