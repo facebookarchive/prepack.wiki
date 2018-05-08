@@ -2,14 +2,14 @@ Prepack diagnostic messages provide details on why Prepack has failed to optimiz
 
 In general, a diagnostic message also points to the source code location of the expression or statement that causes the failure, a call stack for the execution that reached the error location, as well as information on how the unknown environmental value propagated to the failure location.
 
-PP0001 to be defined  
-[PP0002 might be an object with an unknown valueOf or toString method](https://github.com/facebook/prepack/wiki/PP0002)  
-[PP0003 might not be an object, hence the in/instanceof operator might throw a TypeError](https://github.com/facebook/prepack/wiki/PP0003)  
-[PP0004 might be an object that behaves badly for the in/instanceof operator](https://github.com/facebook/prepack/wiki/PP0004)  
-[PP0005 might not be a function](https://github.com/facebook/prepack/wiki/PP0005)  
-[PP0006 eval argument must be a known value](https://github.com/facebook/prepack/wiki/PP0006)   
-[PP0007 with object must be a known value](https://github.com/facebook/prepack/wiki/PP0007)  
-[PP0008 might be a symbol or an object with an unknown valueOf or toString or Symbol.toPrimitive method](https://github.com/facebook/prepack/wiki/PP0008)    
+- PP0001 to be defined  
+- [PP0002 might be an object with an unknown valueOf or toString method](https://github.com/facebook/prepack/wiki/PP0002)
+- [PP0003 might not be an object, hence the in/instanceof operator might throw a TypeError](https://github.com/facebook/prepack/wiki/PP0003)
+- [PP0004 might be an object that behaves badly for the in/instanceof operator](https://github.com/facebook/prepack/wiki/PP0004)
+- [PP0005 might not be a function](https://github.com/facebook/prepack/wiki/PP0005)
+- [PP0006 eval argument must be a known value](https://github.com/facebook/prepack/wiki/PP0006)
+- [PP0007 with object must be a known value](https://github.com/facebook/prepack/wiki/PP0007)
+- [PP0008 might be a symbol or an object with an unknown valueOf or toString or Symbol.toPrimitive method](https://github.com/facebook/prepack/wiki/PP0008)    
 [PP0009 unknown super class](https://github.com/facebook/prepack/wiki/PP0009)    
 [PP0010 unknown super class prototype](https://github.com/facebook/prepack/wiki/PP0010)    
 [PP0011 property key value is unknown](https://github.com/facebook/prepack/wiki/PP0011)    
