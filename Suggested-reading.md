@@ -2,9 +2,9 @@
 If you are new to the project, and want to pick up some background knowledge, here are some pointers.
 
 ## JavaScript code processing
-* Prepack uses [Babel](https://babeljs.io/) to parse and generator JavaScript code. The Prepack's interpreter is directly interpreting the Babel AST.
+Prepack uses [Babel](https://babeljs.io/) to parse and generator JavaScript code. The Prepack's interpreter is directly interpreting the Babel AST.
 ## JavaScript semantics
-* At the core of Prepack is an almost ECMAScript 5 compatible interpreter — implemented in JavaScript! The interpreter closely follows the [ECMAScript 2016 Language Specification](http://www.ecma-international.org/ecma-262/7.0/), with a focus on correctness and spec conformance. You can think of the interpreter in Prepack as a clean reference implementation of JavaScript.
+At the core of Prepack is an almost ECMAScript 5 compatible interpreter — implemented in JavaScript! The interpreter closely follows the [ECMAScript 2016 Language Specification](http://www.ecma-international.org/ecma-262/7.0/), with a focus on correctness and spec conformance. You can think of the interpreter in Prepack as a clean reference implementation of JavaScript.
 
 ## Symbolic execution
 Prepack's interpreter has the ability to operate on _abstract values_ which typically arise from environment interactions. For example, `Date.now` can return an abstract value. You can also manually inject abstract values via auxiliary helper functions such as `__abstract()`. Prepack tracks all operations that are performed over abstract values. When branching over abstract values, Prepack will fork execution and explore all possibilities. Thus, Prepack implements a _Symbolic Execution_ engine for JavaScript. To deal with the state exploration problem, Prepack may join variables and heap properties, resulting in conditional abstract values. 
