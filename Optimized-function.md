@@ -4,7 +4,20 @@ In some cases, the environment may want to do further initialization of the glob
 
 Such initialization code could also benefit from being prepacked and hence there is an option to specify additional functions to optimize along with the global code. Such functions have to be independent of each other. This means that one optimized function may not read a value that is written by another optimized function. In other words, the order in which these functions are called should not matter. Assuming this is true, Prepack can use the heap values that resulted from running the global code, as if they were constants.
 
-It is also a conflict if one function overwrites the values written by another function (except, of course, if both functions write exactly the same value and neither reads the value).
+In order for Prepack to optimize a specific function, you need to tell Prepack the function you want to optimize. This can be done via a special internal function `__optimize(fn)` where `fn` is a reference to the function you want Prepack to try and optimize. For example:
+
+```js
+
+function myFunction() {
+  return 2 + 2;
+}
+
+// use this function to tell Prepack
+// to optimize "myFunction" above
+__optimize(myFunction);
+```
+
+Note: it is also a conflict if one function overwrites the values written by another function (except, of course, if both functions write exactly the same value and neither reads the value).
 
 
  
