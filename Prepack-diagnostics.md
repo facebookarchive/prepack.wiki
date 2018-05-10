@@ -2,7 +2,7 @@ Prepack diagnostic messages provide details on why Prepack has failed to optimiz
 
 In general, a diagnostic message also points to the source code location of the expression or statement that causes the failure, a call stack for the execution that reached the error location, as well as information on how the unknown environmental value propagated to the failure location.
 
-PP0001 to be defined  
+PP0001 to be defined (fallback for all not-yet further differentiated errors)  
 [PP0002 might be an object with an unknown valueOf or toString method](https://github.com/facebook/prepack/wiki/PP0002)    
 [PP0003 might not be an object, hence the in/instanceof operator might throw a TypeError](https://github.com/facebook/prepack/wiki/PP0003)    
 [PP0004 might be an object that behaves badly for the in/instanceof operator](https://github.com/facebook/prepack/wiki/PP0004)    
@@ -44,6 +44,7 @@ PP0001 to be defined
 [PP1003 property write conflicts with write in optimized function](https://github.com/facebook/prepack/wiki/PP1003)  
 [PP1004 syntax error](https://github.com/facebook/prepack/wiki/PP1004)  
 [PP1005 optimized function has parameters that are not yet supported](https://github.com/facebook/prepack/wiki/PP1005)
+[PP1006 Internal slot [[name]] modified in a nested context. This is not yet supported.](https://github.com/facebook/prepack/wiki/PP1006)
 
 [PP8000 Result of Math.random() is made deterministic via a fixed mathRandomSeed](https://github.com/facebook/prepack/wiki/PP8000)
 
