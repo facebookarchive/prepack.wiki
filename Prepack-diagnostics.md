@@ -43,7 +43,7 @@ PP0001 to be defined (fallback for all not-yet further differentiated errors)
 [PP1002 optimized function may terminate abruptly](https://github.com/facebook/prepack/wiki/PP1002)  
 [PP1003 property write conflicts with write in optimized function](https://github.com/facebook/prepack/wiki/PP1003)  
 [PP1004 syntax error](https://github.com/facebook/prepack/wiki/PP1004)  
-[PP1005 optimized function has parameters that are not yet supported](https://github.com/facebook/prepack/wiki/PP1005)
+[PP1005 optimized function has parameters that are not yet supported](https://github.com/facebook/prepack/wiki/PP1005)  
 [PP1006 Internal slot $Name modified in a nested context. This is not yet supported.](https://github.com/facebook/prepack/wiki/PP1006)
 
 [PP8000 Result of Math.random() is made deterministic via a fixed mathRandomSeed](https://github.com/facebook/prepack/wiki/PP8000)
