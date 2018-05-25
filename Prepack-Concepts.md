@@ -1,6 +1,6 @@
 # Prepack Concepts
 
-TODO: Add lots of examples.
+Add examples.
 
 ## Residual code
 
