@@ -2,6 +2,7 @@ Prepack diagnostic messages provide details on why Prepack has failed to optimiz
 
 In general, a diagnostic message also points to the source code location of the expression or statement that causes the failure, a call stack for the execution that reached the error location, as well as information on how the unknown environmental value propagated to the failure location.
 
+## Messages that are generated during the symbolic (abstract) execution of code by Prepack  
 PP0001 to be defined (fallback for all not-yet further differentiated errors)  
 [PP0002 might be an object with an unknown valueOf or toString method](https://github.com/facebook/prepack/wiki/PP0002)    
 [PP0003 might not be an object, hence the in/instanceof operator might throw a TypeError](https://github.com/facebook/prepack/wiki/PP0003)    
