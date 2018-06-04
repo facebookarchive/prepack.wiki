@@ -41,6 +41,7 @@ PP0001 to be defined (fallback for all not-yet further differentiated errors)
 [PP0035 array reduce with initial value is not supported](https://github.com/facebook/prepack/wiki/PP0035)
 [PP0036 total time has exceeded the timeout time](https://github.com/facebook/prepack/wiki/PP0036)  
 
+## Messages that are only generated while optimizing functions
 [PP1001 additional function not defined in the global object](https://github.com/facebook/prepack/wiki/PP1001)  
 [PP1002 optimized function may terminate abruptly](https://github.com/facebook/prepack/wiki/PP1002)  
 [PP1003 property write conflicts with write in optimized function](https://github.com/facebook/prepack/wiki/PP1003)  
@@ -48,6 +49,8 @@ PP0001 to be defined (fallback for all not-yet further differentiated errors)
 [PP1005 optimized function has parameters that are not yet supported](https://github.com/facebook/prepack/wiki/PP1005)  
 [PP1006 Internal slot $Name modified in a nested context. This is not yet supported.](https://github.com/facebook/prepack/wiki/PP1006)
 
+## Informational messages
 [PP8000 Result of Math.random() is made deterministic via a fixed mathRandomSeed](https://github.com/facebook/prepack/wiki/PP8000)
 
+## Messages that are generated while serializing the global heap into Prepacked code
 [PP9000 serializer limitation](https://github.com/facebook/prepack/wiki/PP9000)  
