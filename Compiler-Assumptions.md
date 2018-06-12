@@ -8,7 +8,7 @@ When dealing with abstract values in "pure scope" evaluation, Prepack makes the 
 
 - Name references are assumed to never throw
 - Property reads are assumed to be side effect free. We support getters only if they are side-effect free.
-- [[toString and valueOf]] are assumed to be side-effect free.
+- toString and valueOf are assumed to be side-effect free.
 - instanceof is assumed to never throw
 
 General:
