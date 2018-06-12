@@ -17,6 +17,8 @@ function myFunction() {
 __optimize(myFunction);
 ```
 
+When using optimized functions, Prepack makes the assumption that the function is in "pure scope". Visit the [compiler assumptions](https://github.com/facebook/prepack/wiki/Compiler-Assumptions) pages for more details on these assumptions.
+
 Note: it is also a conflict if one function overwrites the values written by another function (except, of course, if both functions write exactly the same value and neither reads the value).
 
 
