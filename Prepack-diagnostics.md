@@ -40,6 +40,7 @@ PP0001 to be defined (fallback for all not-yet further differentiated errors)
 [PP0034 break or continue with target cannot be guarded by abstract condition](https://github.com/facebook/prepack/wiki/PP0034)     
 [PP0035 array reduce with initial value is not supported](https://github.com/facebook/prepack/wiki/PP0035)
 [PP0036 total time has exceeded the timeout time](https://github.com/facebook/prepack/wiki/PP0036)  
+[PP0037 failed to recover from a for/while loop bail-out due to unsupported logic in loop body](https://github.com/facebook/prepack/wiki/PP0037)  
 
 ## Messages that are only generated while optimizing functions
 [PP1001 additional function not defined in the global object](https://github.com/facebook/prepack/wiki/PP1001)  
