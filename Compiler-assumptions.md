@@ -6,7 +6,7 @@ To allow for better optimizations in the general case, the compiler makes variou
 
 A function is "pure" if...
 - it doesn't mutate any pre-existing observable state
-- calls to the function may be omitted or duplicated; the function must be idempotent and should be deterministic.
+- calls to the function may be omitted or duplicated; in other words, the function must be idempotent and deterministic.
 
 # General
 
