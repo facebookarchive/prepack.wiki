@@ -4,10 +4,9 @@ To allow for better optimizations in the general case, the compiler makes variou
 
 # Terminology
 
-- A function is "side-effect free" if...
-  - it doesn't mutate any observable state
-  - it doesn't throw an exception
-  - calls to the function may be omitted or duplicated
+A function is "pure" if...
+- it doesn't mutate any pre-existing observable state
+- calls to the function may be omitted or duplicated; the function must be idempotent.
 
 # General
 
@@ -19,10 +18,13 @@ To allow for better optimizations in the general case, the compiler makes variou
 
 When dealing with abstract values in "pure scope" evaluation, Prepack makes the following assumptions.
 
-- All built-in intrinsic objects are exactly in the same configuration as they were at the end of the global code execution.
-- Name references are assumed to never throw
-- Property reads are assumed to be side effect free. If a property is backed by a getter, then the getter must be side-effect free.
-- Property writes, possibly backed by setters, and calls to abstract functions may not mutate any state that isn't reachable from call arguments; in particular, they may not mutate built-in intrinsic objects.
+- Name references are assumed to never throw.
+- Property reads are assumed to be side effect free. If a property is backed by a getter, then the getter must be a pure function.
+- Property writes, possibly backed by setters, and calls to abstract functions may only mutate state that is reachable from the call arguments; in particular, they may not mutate built-in intrinsic objects. We say that reachable objects "leak".
 - Property descriptors of leaked objects may not be inspected.
-- `toString` and `valueOf` are assumed to be side-effect free.
+- `toString` and `valueOf` are assumed to be pure.
 - `instanceof` is assumed to never throw.
+
+# "Optimized function" assumptions
+
+- All built-in intrinsic objects are exactly in the same configuration as they were at the end of the global code execution.
