@@ -48,9 +48,7 @@ Use `__makeFinal` to make an object final.
 
 JavaScript is a very dynamic language, and it is generally difficult to statically predict what side effects some JavaScript code might have.
 
-Prepack can evaluate code in a special mode, a "pure scope", where it makes some optimistic assumptions:
-- Calls to abstract functions may not mutate any state that isn't reachable from call arguments.
-- Any abstract values, including results from abstract function calls, are effectively transitively simple objects; i.e. properties are simple data properties, with no accessors such as get or set involved.
+Prepack can evaluate code in a special mode, a "pure scope", where it makes some optimistic assumptions (see [Compiler assumptions](https://github.com/facebook/prepack/wiki/Compiler-assumptions)).
 
 Code evaluated in a "pure scope" can have side effects, as long as Prepack can directly discover them by interpreting the known code.
 
