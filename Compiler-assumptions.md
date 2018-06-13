@@ -18,12 +18,10 @@ A function is "pure" if...
 
 When dealing with abstract values in "pure scope" evaluation, Prepack makes the following assumptions.
 
-- Name references are assumed to never throw.
 - Property reads are assumed to be side effect free. If a property is backed by a getter, then the getter must be a pure function.
 - Property writes, possibly backed by setters, and calls to abstract functions may only mutate state that is reachable from the call arguments; in particular, they may not mutate built-in intrinsic objects. We say that reachable objects "leak".
 - Property descriptors of leaked objects may not be inspected.
-- `toString` and `valueOf` are assumed to be pure.
-- `instanceof` is assumed to never throw.
+- `toString`, `valueOf`, and `instanceof` are assumed to be pure.
 
 # "Optimized function" assumptions
 
