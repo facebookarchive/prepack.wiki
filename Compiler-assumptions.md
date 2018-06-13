@@ -6,7 +6,7 @@ To allow for better optimizations in the general case, the compiler makes variou
 
 A function is "pure" if...
 - it doesn't mutate any pre-existing observable state
-- calls to the function may be omitted or duplicated; the function must be idempotent.
+- calls to the function may be omitted or duplicated; the function must be idempotent and should be deterministic.
 
 # General
 
@@ -14,7 +14,7 @@ A function is "pure" if...
 - The field order of prepacked objects might have changed.
 - `.toString()` on functions is likely to produce slightly different output.
 
-# "Pure scope" assumptions.
+# "Pure scope" assumptions
 
 When dealing with abstract values in "pure scope" evaluation, Prepack makes the following assumptions.
 
