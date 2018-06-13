@@ -23,5 +23,6 @@ When dealing with abstract values in "pure scope" evaluation, Prepack makes the 
 - Name references are assumed to never throw
 - Property reads are assumed to be side effect free. If a property is backed by a getter, then the getter must be side-effect free.
 - Property writes, possibly backed by setters, and calls to abstract functions may not mutate any state that isn't reachable from call arguments; in particular, they may not mutate built-in intrinsic objects.
+- Property descriptors of leaked objects may not be inspected.
 - `toString` and `valueOf` are assumed to be side-effect free.
 - `instanceof` is assumed to never throw.
