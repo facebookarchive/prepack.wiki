@@ -5,12 +5,14 @@ To allow for better optimizations in the general case, the compiler makes variou
 # Terminology
 
 A function is "pure" if...
-- it doesn't mutate any pre-existing observable state
-- calls to the function may be omitted or duplicated; in other words, the function must be idempotent and deterministic.
+- it doesn't mutate any pre-existing observable state, and
+- any particular call to the function may be omitted or duplicated; in other words, the function must be idempotent and deterministic.
 
 Notes:
-- a pure function may mutate temporary and result objects that it creates and possibly returns.
-- a pure function may throw an exception, which is really just a special form of a result.
+- A pure function may inspect declarative bindings and object properties.
+- A pure function may mutate newly created objects.
+- A pure function may return an existing or a newly created object.
+- A pure function may throw an exception, which is really just a special form of a result.
 
 # General
 
