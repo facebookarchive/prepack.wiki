@@ -8,6 +8,10 @@ A function is "pure" if...
 - it doesn't mutate any pre-existing observable state
 - calls to the function may be omitted or duplicated; in other words, the function must be idempotent and deterministic.
 
+Notes:
+- a pure function may mutate temporary and result objects that it creates and possibly returns.
+- a pure function may throw an exception, which is really just a special form of a result.
+
 # General
 
 - Names of functions might not be preserved.
@@ -19,7 +23,7 @@ A function is "pure" if...
 When dealing with abstract values in "pure scope" evaluation, Prepack makes the following assumptions.
 
 - Property reads are assumed to be side effect free. If a property is backed by a getter, then the getter must be a pure function.
-- Property writes, possibly backed by setters, and calls to abstract functions may only mutate state that is reachable from the call arguments; in particular, they may not mutate built-in intrinsic objects. We say that reachable objects "leak".
+- Property writes backed by setters, and calls to abstract functions may only mutate state that is reachable from the call arguments; in particular, they may not mutate built-in intrinsic objects. We say that reachable objects "leak".
 - Property descriptors of leaked objects may not be inspected.
 - `toString`, `valueOf`, and `instanceof` are assumed to be pure.
 
