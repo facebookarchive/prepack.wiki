@@ -4,7 +4,7 @@ Prepack's front-end (the abstract interpreter) produces “effects”, and the b
 
 “Effects” is a data-structure that encodes anything a piece of JavaScript code (an AST node) could have done:
 
-* The “result” --- either a value for normal completion, or an abrupt completion e.g. an exception or a break, continue, return, or a conditional combination of effects where the conditions are mutually exclusive (possibly normal completion, joined abrupt completions)
+* The “result” --- either a normal completion or an abrupt completion e.g. an exception or a break, continue, return, or a conditional combination of effects where the conditions are mutually exclusive (possibly normal completion, joined abrupt completions)
     * A possibly normal completion and joined abrupt completions have effects --- so we actually have an effects tree. In this case, the nested effects conceptually apply after the outer effects; the outer effects can be seen as a prefix, and the nested effects as a suffix
 * modified bindings for variables (possibly with conditional values)
 * modified object properties for objects (possibly with conditional values)
