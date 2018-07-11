@@ -29,6 +29,8 @@ When dealing with abstract values in "pure scope" evaluation, Prepack makes the 
 - Property descriptors of leaked objects may not be inspected.
 - `toString`, `valueOf`, and `instanceof` are assumed to be pure.
 
+React compiler has the additional assumption that your React code follows [these rules](https://gist.github.com/sebmarkbage/75f0838967cd003cd7f9ab938eb1958f#mutating-objects-created-by-render)
+
 # "Optimized function" assumptions
 
 - All built-in intrinsic objects are exactly in the same configuration as they were at the end of the global code execution.
