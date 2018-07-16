@@ -38,7 +38,7 @@ PP0001 to be defined (fallback for all not-yet further differentiated errors)
 [PP0032 prototype access on unknown object](https://github.com/facebook/prepack/wiki/PP0032)   
 [PP0033 value passed to __optimize is not valid javascript function or React root component](https://github.com/facebook/prepack/wiki/PP0033)  
 [PP0034 break or continue with target cannot be guarded by abstract condition](https://github.com/facebook/prepack/wiki/PP0034)     
-[PP0035 array reduce with initial value is not supported](https://github.com/facebook/prepack/wiki/PP0035)
+[PP0035 break, throw or return cannot be guarded by abstract condition](https://github.com/facebook/prepack/wiki/PP0035)
 [PP0036 total time has exceeded the timeout time](https://github.com/facebook/prepack/wiki/PP0036)  
 [PP0037 failed to recover from a for/while loop bail-out due to unsupported logic in loop body](https://github.com/facebook/prepack/wiki/PP0037)  
 
