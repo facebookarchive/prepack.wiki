@@ -51,6 +51,7 @@ PP0001 to be defined (fallback for all not-yet further differentiated errors)
 [PP1006 Internal slot $Name modified in a nested context. This is not yet supported.](https://github.com/facebook/prepack/wiki/PP1006)  
 [PP1007 Side-effects from mutating a property/binding or throwing](https://github.com/facebook/prepack/wiki/PP1007)  
 [PP1008 Called __optimize in failed speculative context](https://github.com/facebook/prepack/wiki/PP1008)
+[PP1009 Called __optimize in multiple contexts with differing effects](https://github.com/facebook/prepack/wiki/PP1009)
 
 ## Informational messages
 [PP8000 Result of Math.random() is made deterministic via a fixed mathRandomSeed](https://github.com/facebook/prepack/wiki/PP8000)
