@@ -8,6 +8,12 @@
 
 ## Current Assumptions
 
+### Purity
+
+We default to all `__optimized` functions [being pure](https://github.com/facebook/prepack/wiki/Compiler-assumptions#terminology). In this case, the assumptions below about mutation are no longer an issue. `__optimized` functions marked as pure check their purity and emit compiler diagnostics [PP1003](https://github.com/facebook/prepack/wiki/PP1003) and [PP1007](https://github.com/facebook/prepack/wiki/PP1007). 
+
+It is possible to specify non-pure optimized functions, but they likely will not work as expected in most cases.
+
 ### Mutation
 
 For any mutation that results in a concrete value, it is okay to emit code assigning that concrete value to its binding/property
