@@ -1,5 +1,3 @@
-# Documentation for Optimized Functions
-
 ## History
 
 * Originally built for this use case #799 with some specific constraints:
