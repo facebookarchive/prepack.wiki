@@ -9,3 +9,4 @@ Welcome to the Prepack wiki!
 * [How to optimize specific functions](https://github.com/facebook/prepack/wiki/Optimized-function)
 * [How to use Prepack to optimize and compile React components](https://github.com/facebook/prepack/wiki/react-compiler)
 * [Assumptions Prepack makes during compilation](https://github.com/facebook/prepack/wiki/Compiler-assumptions)
+* [Optimized Functions feature history + examples](https://github.com/facebook/prepack/wiki/Optimized-Functions)
