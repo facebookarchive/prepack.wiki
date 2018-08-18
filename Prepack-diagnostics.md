@@ -42,7 +42,7 @@ PP0001 to be defined (fallback for all not-yet further differentiated errors)
 [PP0036 total time has exceeded the timeout time](https://github.com/facebook/prepack/wiki/PP0036)  
 [PP0037 failed to recover from a for/while loop bail-out due to unsupported logic in loop body](https://github.com/facebook/prepack/wiki/PP0037)  
 [PP0038 unknown descriptor attributes on deleted property](https://github.com/facebook/prepack/wiki/PP0038)
-[PP0039 construct not supported by optimization scenario]
+PP0039 Instant Render does not support this construct
 [PP0040 Assumed condition cannot hold](https://github.com/facebook/prepack/wiki/PP0040)  
 
 ## Messages that are only generated while optimizing functions
