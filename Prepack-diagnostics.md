@@ -45,6 +45,7 @@ PP0001 to be defined (fallback for all not-yet further differentiated errors)
 PP0039 Instant Render does not yet support cyclical arrays or objects   
 [PP0040 Assumed condition cannot hold](https://github.com/facebook/prepack/wiki/PP0040)  
 [PP0041 Set could have both failed and succeeded](https://github.com/facebook/prepack/wiki/PP0041)   
+[PP0042 Conditional descriptor not supported](https://github.com/facebook/prepack/wiki/PP0042)   
 
 ## Messages that are only generated while optimizing functions
 [PP1001 additional function not defined in the global object](https://github.com/facebook/prepack/wiki/PP1001)  
