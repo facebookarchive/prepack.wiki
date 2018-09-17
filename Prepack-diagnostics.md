@@ -48,6 +48,7 @@ PP0039 Instant Render unsupported error
 [PP0042 Conditional descriptor not supported](https://github.com/facebook/prepack/wiki/PP0042)   
 [PP0043 Property might invoke a setter](https://github.com/facebook/prepack/wiki/PP0043)   
 PP0044 Instant Render warning
+[PP0045 Maximum stack depth exceeded](https://github.com/facebook/prepack/wiki/PP0045)   
 
 ## Messages that are only generated while optimizing functions
 [PP1001 additional function not defined in the global object](https://github.com/facebook/prepack/wiki/PP1001)  
